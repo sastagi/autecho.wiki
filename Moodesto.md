@@ -1,0 +1,1 @@
+This application is an Android application to keep track of emotions and moods.
